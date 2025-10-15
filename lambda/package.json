@@ -1,0 +1,16 @@
+{
+  "name": "hello-jean-terraform-lambda",
+  "version": "1.0.0",
+  "description": "Hello World TypeScript Lambda for Terraform",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "package": "npm run clean && npm run build && zip -r lambda-deployment.zip dist/ node_modules/"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.119",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {}
+}
